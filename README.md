@@ -1,0 +1,1 @@
+# AtividadeOperador-Tern-rio-e-CASE
